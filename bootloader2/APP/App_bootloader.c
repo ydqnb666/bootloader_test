@@ -3,7 +3,7 @@
 #if bootloader2
 
 uint8_t App_Upadte_Status = 0;
-
+// 检查更新
 void App_BootLoader_Check_Update(void)
 {
     uint8_t data[3] = {0};

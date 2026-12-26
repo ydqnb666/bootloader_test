@@ -3,18 +3,18 @@
         {
             "name": "bootloader2",
             "includePath": [
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Core\\Inc",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Inc",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Inc\\Legacy",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Drivers\\CMSIS\\Include",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Int",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\APP",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Core\\Inc",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Inc",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Inc\\Legacy",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Drivers\\CMSIS\\Device\\ST\\STM32F1xx\\Include",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Drivers\\CMSIS\\Include",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Int",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\APP",
                 "D:\\keil\\ARM\\ARMCC\\include",
                 "D:\\keil\\ARM\\ARMCC\\include\\rw",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\MDK-ARM",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Core\\Src",
-                "d:\\code\\stm32\\BootLoader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Src"
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\MDK-ARM",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Core\\Src",
+                "d:\\develop\\Git\\test\\bootloader\\bootloader2\\Drivers\\STM32F1xx_HAL_Driver\\Src"
             ],
             "defines": [
                 "USE_HAL_DRIVER",
